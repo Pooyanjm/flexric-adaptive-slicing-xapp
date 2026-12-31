@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite this software."
+title: "FlexRIC Adaptive Slicing xApp: UE-Aware Exact Integer Max-Min Resource Allocation"
+type: software
+authors:
+  - family-names: Jahanmanesh
+    given-names: Pooyan
+    affiliation: Iran University of Science and Technology
+repository-code: "https://github.com/Pooyanjm/flexric-adaptive-slicing-xapp"
+keywords:
+  - O-RAN
+  - FlexRIC
+  - xApp
+  - network slicing
+  - max-min fairness
+  - reproducibility
