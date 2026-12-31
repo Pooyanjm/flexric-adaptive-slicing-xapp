@@ -1,0 +1,108 @@
+[EXP-006 Policy] FIXED
+[UTIL]: Setting the config -c file to /usr/local/etc/flexric/flexric.conf
+[UTIL]: Setting path -p for the shared libraries to /usr/local/lib/flexric/
+[xAapp]: Initializing ... 
+[xApp]: nearRT-RIC IP Address = 127.0.0.1, PORT = 36422
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libpdcp_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/librc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libtc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libkpm_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libmac_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libccc_sm.so 
+[CCC SM Agent]: Initialized with JSON-based encoding
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/librlc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libslice_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libgtp_sm.so 
+[NEAR-RIC]: Loading SM ID = 144 with def = PDCP_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 3 with def = ORAN-E2SM-RC 
+[NEAR-RIC]: Loading SM ID = 146 with def = TC_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 2 with def = ORAN-E2SM-KPM 
+[NEAR-RIC]: Loading SM ID = 142 with def = MAC_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 4 with def = ORAN-E2SM-CCC 
+[NEAR-RIC]: Loading SM ID = 143 with def = RLC_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 145 with def = SLICE_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 148 with def = GTP_STATS_V0 
+[xApp]: DB filename = /tmp/xapp_db_1795960553311089 
+ [xApp]: E42 SETUP-REQUEST tx
+[xApp]: E42 SETUP-RESPONSE rx 
+[xApp]: xApp ID = 9 
+Connected E2 nodes len = 1
+Registered ran func id = 2
+Registered ran func id = 3
+Registered ran func id = 4
+Registered ran func id = 142
+Registered ran func id = 143
+Registered ran func id = 144
+Registered ran func id = 145
+Registered ran func id = 146
+Registered ran func id = 148
+[xApp]: E42 RIC SUBSCRIPTION REQUEST tx RAN_FUNC_ID 145 RIC_REQ_ID 1 
+[xApp]: SUBSCRIPTION RESPONSE rx
+[xApp]: Successfully subscribed to RAN_FUNC_ID 145 
+[EXP-019] LAMBDA=0.000000
+[EXP-008] ITERATIONS=20
+SLICE ind_msg latency = 815 μs
+[xApp Load] report=1 UE=[6,2,2]
+SLICE ind_msg latency = 664 μs
+SLICE ind_msg latency = 695 μs
+SLICE ind_msg latency = 785 μs
+SLICE ind_msg latency = 697 μs
+SLICE ind_msg latency = 1288 μs
+[xApp Load] report=6 UE=[6,2,2]
+SLICE ind_msg latency = 1367 μs
+SLICE ind_msg latency = 1153 μs
+SLICE ind_msg latency = 816 μs
+SLICE ind_msg latency = 716 μs
+SLICE ind_msg latency = 618 μs
+[xApp Load] report=11 UE=[6,2,2]
+SLICE ind_msg latency = 837 μs
+SLICE ind_msg latency = 904 μs
+SLICE ind_msg latency = 1117 μs
+SLICE ind_msg latency = 717 μs
+SLICE ind_msg latency = 733 μs
+[xApp Load] report=16 UE=[6,2,2]
+SLICE ind_msg latency = 659 μs
+SLICE ind_msg latency = 803 μs
+SLICE ind_msg latency = 864 μs
+SLICE ind_msg latency = 1005 μs
+SLICE ind_msg latency = 768 μs
+[xApp Load] report=21 UE=[6,2,2]
+SLICE ind_msg latency = 664 μs
+SLICE ind_msg latency = 659 μs
+SLICE ind_msg latency = 680 μs
+SLICE ind_msg latency = 559 μs
+SLICE ind_msg latency = 753 μs
+[xApp Load] report=26 UE=[6,2,2]
+SLICE ind_msg latency = 677 μs
+SLICE ind_msg latency = 879 μs
+SLICE ind_msg latency = 1110 μs
+SLICE ind_msg latency = 751 μs
+SLICE ind_msg latency = 963 μs
+[xApp Load] report=31 UE=[6,2,2]
+SLICE ind_msg latency = 750 μs
+SLICE ind_msg latency = 757 μs
+SLICE ind_msg latency = 872 μs
+SLICE ind_msg latency = 701 μs
+SLICE ind_msg latency = 984 μs
+[xApp Load] report=36 UE=[6,2,2]
+SLICE ind_msg latency = 751 μs
+SLICE ind_msg latency = 673 μs
+SLICE ind_msg latency = 672 μs
+SLICE ind_msg latency = 905 μs
+SLICE ind_msg latency = 782 μs
+[xApp Load] report=41 UE=[6,2,2]
+SLICE ind_msg latency = 717 μs
+SLICE ind_msg latency = 706 μs
+[EXP-003] TOTAL_CONTROL_RESPONSES=0
+[EXP-016] RECEIVED_REPORTS=43
+[EXP-016] PROCESSED_REPORTS=20
+[EXP-016] LAST_REPORT_ID=41
+[EXP-016] POSITIVE_GAIN_DECISIONS=0
+[EXP-016] SKIPPED_NO_GAIN=0
+[EXP-016] SUCCESSFUL_CONTROLS=0
+[EXP-019] SKIPPED_COST=0
+[EXP-019] TOTAL_SWITCHING_UNITS=0
+[xApp]: E42 RIC_SUBSCRIPTION_DELETE_REQUEST tx RAN_FUNC_ID 145 RIC_REQ_ID 1 
+[xApp]: E42 SUBSCRIPTION DELETE RESPONSE rx
+[xApp]: Successfully stopped 
+Test xApp run SUCCESSFULLY

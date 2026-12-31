@@ -1,0 +1,122 @@
+[UTIL]: Setting the config -c file to /usr/local/etc/flexric/flexric.conf
+[UTIL]: Setting path -p for the shared libraries to /usr/local/lib/flexric/
+[E2 AGENT]: nb_id 1, mcc 505, mnc 1, mnc_digit_len 2, ran_type ngran_gNB
+[E2 AGENT]: nearRT-RIC IP Address = 127.0.0.1, PORT = 36421, RAN type = ngran_gNB, nb_id = 1
+[E2 AGENT]: Initializing ... 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libpdcp_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/librc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libtc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libkpm_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libmac_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libccc_sm.so 
+[CCC SM Agent]: Initialized with JSON-based encoding
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/librlc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libslice_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libgtp_sm.so 
+[E2-AGENT]: E2 SETUP-REQUEST tx 
+[E2-AGENT]: E2 SETUP RESPONSE rx
+[E2-AGENT]: Transaction ID E2 SETUP-REQUEST 0 E2 SETUP-RESPONSE 0 
+[E2 AGENT]: RIC_SUBSCRIPTION_REQUEST rx RAN_FUNC_ID 145 RIC_REQ_ID 1048
+[E2-AGENT]: RIC_SUBSCRIPTION_REQUEST rx
+[EXP-015] MODE=DISABLED PERIOD_REPORTS=20
+[EXP-009] MODE=PERIODIC\n[EXP-007 Scenario] report=1 scenario=100 change_us=14555558900
+[EXP-006 Eval] report=1 scenario=100 served=13 unmet=30
+[Load Scenario] report=1 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=2 scenario=100 served=13 unmet=30
+[Load Scenario] report=2 scenario=100 UE=[16,12,15]
+[E2 Agent]: SLICE CONTROL ADD rx
+[Dynamic Slice] ID=0 LOW=0 HIGH=4
+[Dynamic Slice] ID=2 LOW=5 HIGH=8
+[Dynamic Slice] ID=5 LOW=9 HIGH=12
+[EXP-007 Debug] matched=1 scenario=100 start_report=1 last_applied=0 change_us=14555558900
+[EXP-007 Apply] scenario=100 start_report=1 applied_us=14555565019 delay_us=6119 matched=1
+[EXP-005 Model] slice=0 load=16 capacity=5 served=5 unmet=11
+[EXP-005 Model] slice=2 load=12 capacity=4 served=4 unmet=8
+[EXP-005 Model] slice=5 load=15 capacity=4 served=4 unmet=11
+[EXP-005 Model] TOTAL served=13 unmet=30
+[E2-AGENT]: CONTROL ACKNOWLEDGE tx
+[EXP-006 Eval] report=3 scenario=100 served=13 unmet=30
+[Load Scenario] report=3 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=4 scenario=100 served=13 unmet=30
+[Load Scenario] report=4 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=5 scenario=100 served=13 unmet=30
+[Load Scenario] report=5 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=6 scenario=100 served=13 unmet=30
+[Load Scenario] report=6 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=7 scenario=100 served=13 unmet=30
+[Load Scenario] report=7 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=8 scenario=100 served=13 unmet=30
+[Load Scenario] report=8 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=9 scenario=100 served=13 unmet=30
+[Load Scenario] report=9 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=10 scenario=100 served=13 unmet=30
+[Load Scenario] report=10 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=11 scenario=100 served=13 unmet=30
+[Load Scenario] report=11 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=12 scenario=100 served=13 unmet=30
+[Load Scenario] report=12 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=13 scenario=100 served=13 unmet=30
+[Load Scenario] report=13 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=14 scenario=100 served=13 unmet=30
+[Load Scenario] report=14 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=15 scenario=100 served=13 unmet=30
+[Load Scenario] report=15 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=16 scenario=100 served=13 unmet=30
+[Load Scenario] report=16 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=17 scenario=100 served=13 unmet=30
+[Load Scenario] report=17 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=18 scenario=100 served=13 unmet=30
+[Load Scenario] report=18 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=19 scenario=100 served=13 unmet=30
+[Load Scenario] report=19 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=20 scenario=100 served=13 unmet=30
+[Load Scenario] report=20 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=21 scenario=100 served=13 unmet=30
+[Load Scenario] report=21 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=22 scenario=100 served=13 unmet=30
+[Load Scenario] report=22 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=23 scenario=100 served=13 unmet=30
+[Load Scenario] report=23 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=24 scenario=100 served=13 unmet=30
+[Load Scenario] report=24 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=25 scenario=100 served=13 unmet=30
+[Load Scenario] report=25 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=26 scenario=100 served=13 unmet=30
+[Load Scenario] report=26 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=27 scenario=100 served=13 unmet=30
+[Load Scenario] report=27 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=28 scenario=100 served=13 unmet=30
+[Load Scenario] report=28 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=29 scenario=100 served=13 unmet=30
+[Load Scenario] report=29 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=30 scenario=100 served=13 unmet=30
+[Load Scenario] report=30 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=31 scenario=100 served=13 unmet=30
+[Load Scenario] report=31 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=32 scenario=100 served=13 unmet=30
+[Load Scenario] report=32 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=33 scenario=100 served=13 unmet=30
+[Load Scenario] report=33 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=34 scenario=100 served=13 unmet=30
+[Load Scenario] report=34 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=35 scenario=100 served=13 unmet=30
+[Load Scenario] report=35 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=36 scenario=100 served=13 unmet=30
+[Load Scenario] report=36 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=37 scenario=100 served=13 unmet=30
+[Load Scenario] report=37 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=38 scenario=100 served=13 unmet=30
+[Load Scenario] report=38 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=39 scenario=100 served=13 unmet=30
+[Load Scenario] report=39 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=40 scenario=100 served=13 unmet=30
+[Load Scenario] report=40 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=41 scenario=100 served=13 unmet=30
+[Load Scenario] report=41 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=42 scenario=100 served=13 unmet=30
+[Load Scenario] report=42 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=43 scenario=100 served=13 unmet=30
+[Load Scenario] report=43 scenario=100 UE=[16,12,15]
+[EXP-006 Eval] report=44 scenario=100 served=13 unmet=30
+[Load Scenario] report=44 scenario=100 UE=[16,12,15]
+[E2-AGENT]: RIC_SUBSCRIPTION_DELETE_REQUEST rx RAN_FUNC_ID 145  RIC_REQ_ID 1048  

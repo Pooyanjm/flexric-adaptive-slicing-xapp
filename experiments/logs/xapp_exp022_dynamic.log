@@ -1,0 +1,141 @@
+[EXP-006 Policy] DYNAMIC
+[UTIL]: Setting the config -c file to /usr/local/etc/flexric/flexric.conf
+[UTIL]: Setting path -p for the shared libraries to /usr/local/lib/flexric/
+[xAapp]: Initializing ... 
+[xApp]: nearRT-RIC IP Address = 127.0.0.1, PORT = 36422
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libpdcp_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/librc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libtc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libkpm_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libmac_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libccc_sm.so 
+[CCC SM Agent]: Initialized with JSON-based encoding
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/librlc_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libslice_sm.so 
+[E2 AGENT]: Opening plugin from path = /usr/local/lib/flexric/libgtp_sm.so 
+[NEAR-RIC]: Loading SM ID = 144 with def = PDCP_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 3 with def = ORAN-E2SM-RC 
+[NEAR-RIC]: Loading SM ID = 146 with def = TC_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 2 with def = ORAN-E2SM-KPM 
+[NEAR-RIC]: Loading SM ID = 142 with def = MAC_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 4 with def = ORAN-E2SM-CCC 
+[NEAR-RIC]: Loading SM ID = 143 with def = RLC_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 145 with def = SLICE_STATS_V0 
+[NEAR-RIC]: Loading SM ID = 148 with def = GTP_STATS_V0 
+[xApp]: DB filename = /tmp/xapp_db_1795959354423479 
+ [xApp]: E42 SETUP-REQUEST tx
+[xApp]: E42 SETUP-RESPONSE rx 
+[xApp]: xApp ID = 8 
+Connected E2 nodes len = 1
+Registered ran func id = 2
+Registered ran func id = 3
+Registered ran func id = 4
+Registered ran func id = 142
+Registered ran func id = 143
+Registered ran func id = 144
+Registered ran func id = 145
+Registered ran func id = 146
+Registered ran func id = 148
+[xApp]: E42 RIC SUBSCRIPTION REQUEST tx RAN_FUNC_ID 145 RIC_REQ_ID 1 
+[xApp]: SUBSCRIPTION RESPONSE rx
+[xApp]: Successfully subscribed to RAN_FUNC_ID 145 
+[EXP-019] LAMBDA=0.000000
+[EXP-008] ITERATIONS=20
+SLICE ind_msg latency = 843 μs
+[xApp Load] report=1 UE=[8,2,2]
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+[EXP-021] FAIRNESS_GAIN=0.500000
+[EXP-019] ADMIT report=1 gain=0.500000 cost=0.346154 net=0.500000
+[EXP-003] LOAD=[8,2,2] ALLOCATION=[8,2,2]
+[Dynamic xApp] Applied allocation: 8, 2, 2
+ADD STATIC DL SLICE: id 0, pos_low 0, pos_high 7
+ADD STATIC DL SLICE: id 2, pos_low 8, pos_high 9
+ADD STATIC DL SLICE: id 5, pos_low 10, pos_high 11
+[xApp]: CONTROL-REQUEST tx 
+SLICE ind_msg latency = 590 μs
+[xApp]: CONTROL ACK rx
+[xApp]: Successfully received CONTROL response
+[EXP-004] LOAD_TO_CONTROL_US=4578 CONTROL_CALL_US=981
+[EXP-003] CONTROL_RESPONSE count=1
+SLICE ind_msg latency = 732 μs
+SLICE ind_msg latency = 873 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 816 μs
+SLICE ind_msg latency = 754 μs
+[xApp Load] report=6 UE=[8,2,2]
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 949 μs
+SLICE ind_msg latency = 670 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 702 μs
+SLICE ind_msg latency = 582 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 582 μs
+[xApp Load] report=11 UE=[8,2,2]
+SLICE ind_msg latency = 631 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 634 μs
+SLICE ind_msg latency = 595 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 575 μs
+SLICE ind_msg latency = 793 μs
+[xApp Load] report=16 UE=[8,2,2]
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 580 μs
+SLICE ind_msg latency = 723 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 838 μs
+SLICE ind_msg latency = 823 μs
+SLICE ind_msg latency = 703 μs
+[xApp Load] report=21 UE=[8,2,2]
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 676 μs
+SLICE ind_msg latency = 599 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 735 μs
+SLICE ind_msg latency = 1049 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 813 μs
+[xApp Load] report=26 UE=[8,2,2]
+SLICE ind_msg latency = 831 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 625 μs
+SLICE ind_msg latency = 664 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 497 μs
+SLICE ind_msg latency = 720 μs
+[xApp Load] report=31 UE=[8,2,2]
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 588 μs
+SLICE ind_msg latency = 863 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 899 μs
+SLICE ind_msg latency = 832 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 589 μs
+[xApp Load] report=36 UE=[8,2,2]
+SLICE ind_msg latency = 628 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 851 μs
+SLICE ind_msg latency = 559 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 832 μs
+SLICE ind_msg latency = 804 μs
+[xApp Load] report=41 UE=[8,2,2]
+SLICE ind_msg latency = 659 μs
+[EXP-020] MAXMIN Allocation=[8,2,2] Used=12
+SLICE ind_msg latency = 805 μs
+SLICE ind_msg latency = 811 μs
+[EXP-003] TOTAL_CONTROL_RESPONSES=1
+[EXP-016] RECEIVED_REPORTS=44
+[EXP-016] PROCESSED_REPORTS=20
+[EXP-016] LAST_REPORT_ID=42
+[EXP-016] POSITIVE_GAIN_DECISIONS=1
+[EXP-016] SKIPPED_NO_GAIN=0
+[EXP-016] SUCCESSFUL_CONTROLS=1
+[EXP-019] SKIPPED_COST=0
+[EXP-019] TOTAL_SWITCHING_UNITS=4
+[xApp]: E42 RIC_SUBSCRIPTION_DELETE_REQUEST tx RAN_FUNC_ID 145 RIC_REQ_ID 1 
+[xApp]: E42 SUBSCRIPTION DELETE RESPONSE rx
+[xApp]: Successfully stopped 
+Test xApp run SUCCESSFULLY
