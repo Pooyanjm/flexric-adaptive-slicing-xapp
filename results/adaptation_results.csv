@@ -1,0 +1,5 @@
+source,start_report,eval_report,demand_slice_0,demand_slice_2,demand_slice_5,allocation_slice_0,allocation_slice_2,allocation_slice_5,served,unmet,apply_ms
+agent_exp020_debug2.log,1,3,8,2,2,8,2,2,12,0,5.475
+agent_exp020_debug2.log,45,47,2,8,2,2,8,2,12,0,6.374
+agent_exp020_debug3.log,1,3,2,2,8,2,2,8,12,0,6.046
+agent_exp020_debug4.log,1,3,16,12,15,5,4,4,13,30,6.119
