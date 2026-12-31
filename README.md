@@ -1,75 +1,58 @@
 # FlexRIC Adaptive Slicing xApp
 
-**UE-aware dynamic resource allocation with exact integer lexicographic max-min fairness**
+**Pooyan Jahanmanesh** · Iran University of Science and Technology (IUST)
 
-Pooyan Jahanmanesh — Iran University of Science and Technology (IUST)
+**Research artifact for UE-aware dynamic resource allocation and exact integer lexicographic max-min fairness.**
 
-This research artifact accompanies the Persian conference-format project report on the design, implementation and evaluation of an adaptive slicing xApp using FlexRIC. It contains the archived experimental C implementation, final logs, reconstructed demand inputs, a reproducible results extractor, and an independent Python reference solver.
+## The problem
 
-## Architecture
+A simulated network had capacity for **13 requests** but served only **8 of 10** because resources were assigned to the wrong slices. An adaptive xApp can redistribute the available capacity without increasing the total budget.
 
-```mermaid
-flowchart TD
-  A[UE-aware xApp] <-->|E42: reports and control| B[FlexRIC Near-RT RIC]
-  B <-->|E2: Slice SM 145| C[gNB emulator / E2 agent]
-  D[Synthetic demand file] --> C
-```
+This project studies three slice IDs (**0, 2, 5**) and a fixed budget of **13 abstract capacity units**. It compares a fixed allocation with an adaptive allocation computed from per-slice synthetic user counts.
 
-The controller computes a feasible integer allocation for slice IDs 0, 2 and 5, maximizing the sorted satisfaction ratios lexicographically. A new allocation is admitted when the fairness improvement is positive and exceeds the weighted switching cost. Capacity is fixed at 13 abstract units. This is a software-in-the-loop emulator experiment, not a radio testbed or evidence of actual PRB/throughput improvements.
+## Recorded experiment results
 
-## Recorded results
-
-| Total demand | Fixed served | Dynamic served | Fixed min. satisfaction | Dynamic min. satisfaction | Dynamic apply delay (ms) |
+| Total demand | Fixed served | Adaptive served | Worst-slice satisfaction: fixed | Adaptive | Apply delay |
 |---:|---:|---:|---:|---:|---:|
-| 10 | 8 | 10 | 66.67% | 100% | 6.060 |
-| 12 | 8 | 12 | 50% | 100% | 5.808 |
-| 100 | 13 | 13 | 6.67% | 12% | 7.256 |
+| 10 | 8 | **10** | 66.67% | **100%** | 6.060 ms |
+| 12 | 8 | **12** | 50% | **100%** | 5.808 ms |
+| 100 | 13 | **13** | 6.67% | **12%** | 7.256 ms |
 
-Each policy/load combination has one archived run. The delay is measured inside the emulator from demand-change detection to control application, not UE packet latency. The cost weight is zero for all six final runs. The dashboard is illustrative and does not provide live FlexRIC measurements.
+The fixed shares are **(4, 4, 5)**, in slice order **(0, 2, 5)**. The adaptive allocations are **(6, 2, 2)**, **(8, 2, 2)** and **(8, 3, 2)** for demand vectors **(6, 2, 2)**, **(8, 2, 2)** and **(60, 25, 15)**, respectively.
 
-## Reproduce the reported numerical results
+These are **software-in-the-loop emulator** results, not physical-radio throughput or packet-latency measurements. Each policy/load combination has one archived run; the switching-cost weight was zero.
 
-Python 3.9+; no third-party packages are needed for offline analysis.
+## Standalone reference allocator
 
-```bash
-python3 scripts/extract_results.py
-python3 -m unittest discover -s tests -v
-python3 scripts/reference_allocator.py 60 25 15
-```
-
-The first command rebuilds `results/summary.csv` from the final logs. The test verifies all six recorded runs, service totals, control counts, application delays and agreement of the dynamic allocations with the independent exact solver. No new FlexRIC runs are performed by these commands.
-
-## Repository structure
-
-| Path | Contents |
-|---|---|
-| `flexric-overlay/` | Six archived C files, in upstream-relative paths |
-| `experiments/logs/` | Twelve final agent/xApp logs and one RIC log |
-| `experiments/demand/` | Three reconstructed constant-load input files |
-| `results/summary.csv` | Extracted and calculated results with log provenance |
-| `scripts/` | Offline extractor and independent reference allocator |
-| `tests/` | Regression check against archived results |
-| `dashboard/` | Original illustrative Streamlit demo |
-| `docs/` | Integration guidance, provenance, publication checklist |
-| `CITATION.cff` | Software citation metadata |
-
-## Integrate with FlexRIC
-
-This is an overlay, **not a standalone FlexRIC distribution**. The previously recorded baseline is `46af1074` (short commit ID; verify against the original VM). See [integration notes](docs/REPRODUCE.md). The original archive does not include CMake edits, the complete repository, or dependency snapshots; a fresh C build has not been validated in this package. The offline result reproduction is tested.
-
-## Dashboard (optional)
+The [C11 implementation](src/allocator.c) independently computes an exact integer lexicographic max-min allocation. It does **not** depend on FlexRIC libraries.
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r dashboard/requirements.txt
-python3 -m streamlit run dashboard/app.py
+cc -std=c11 -O2 -Wall -Wextra src/allocator.c -o allocator
+./allocator 60 25 15
 ```
 
-## Citation and release
+Expected output:
 
-Use `CITATION.cff` or GitHub's **Cite this repository** feature. The intended first release tag is `v1.0.0`; create it only after publishing and verifying the repository. No DOI has been assigned. See [publication checklist](docs/PUBLISH.md) before making this repository public.
+```text
+8 3 2
+```
 
-## Licensing and attribution
+The source compares fractions using integer cross-multiplication to avoid floating-point ordering errors.
 
-The archived C files retain their original `LicenseRef-CSSL-1.0` identifiers. FlexRIC is an upstream dependency developed by its contributors; this repository is not an official FlexRIC distribution. See [licensing notes](docs/LICENSE_NOTES.md). Obtain the applicable upstream LICENSE and NOTICE from the exact checkout before public redistribution. No blanket MIT license is asserted for the combined artifact.
+## Research files currently published
+
+- [Recorded results table](results/summary.csv)
+- [Standalone C reference allocator](src/allocator.c)
+- [Software citation metadata](CITATION.cff)
+- [MIT license](LICENSE) for original standalone software and documentation
+- [Upstream license and redistribution notes](docs/LICENSE_NOTES.md)
+
+**Reproducibility status:** This repository currently publishes the standalone C reference and the six-run numerical summary. Full raw logs, Python analysis, tests, and dashboard are being prepared for publication; they are **not yet available in this repository**. The original FlexRIC integration is excluded pending verification of its upstream licensing terms. Do not treat the standalone C program as a complete FlexRIC xApp.
+
+## Research limitations
+
+The capacity units are abstract; the demand comes from synthetic users. There is no claim of real PRB, radio-throughput, or user-packet latency improvement. Control application delay is measured in the emulator between detection of a demand change and application of the control command.
+
+## Citation and attribution
+
+Please use [CITATION.cff](CITATION.cff) to cite this independent academic project. [FlexRIC](https://gitlab.eurecom.fr/mosaic5g/flexric) is an upstream research platform and is not redistributed here. See [license scope](docs/LICENSE_NOTES.md).
