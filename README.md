@@ -43,11 +43,18 @@ The source compares fractions using integer cross-multiplication to avoid floati
 
 - [Recorded results table](results/summary.csv)
 - [Standalone C reference allocator](src/allocator.c)
+- [Independent Python reference solver](scripts/reference_allocator.py)
+- [Archived-log extractor](scripts/extract_results.py) (requires raw logs)
+- [Demand input vectors](experiments/demand/)
+- [Interactive six-run dashboard](dashboard/index.html)
+- [Adaptation and recovery evidence tables](results/)
+- [Standalone verification tests](tests/test_allocator.py)
+- [Reproduction guide](docs/REPRODUCE.md)
 - [Software citation metadata](CITATION.cff)
 - [MIT license](LICENSE) for original standalone software and documentation
 - [Upstream license and redistribution notes](docs/LICENSE_NOTES.md)
 
-**Reproducibility status:** This repository currently publishes the standalone C reference and the six-run numerical summary. Full raw logs, Python analysis, tests, and dashboard are being prepared for publication; they are **not yet available in this repository**. The original FlexRIC integration is excluded pending verification of its upstream licensing terms. Do not treat the standalone C program as a complete FlexRIC xApp.
+**Reproducibility status:** This repository currently publishes the standalone C reference and the six-run numerical summary. The independent Python solver, tests, CSV summaries and a static dashboard are published. **The 16 raw emulator logs are not yet uploaded**; therefore the log extractor and full archival regression test cannot be executed from a fresh clone. The standalone tests can be run now using `python -m unittest discover -s tests -p test_allocator.py -v`. The original FlexRIC integration is excluded pending verification of its upstream licensing terms. Do not treat the standalone C program as a complete FlexRIC xApp.
 
 ## Research limitations
 
