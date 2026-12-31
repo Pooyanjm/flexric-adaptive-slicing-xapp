@@ -1,0 +1,19 @@
+name: Standalone allocator checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test independent Python solver
+        run: python -m unittest discover -s tests -p test_allocator.py -v
+      - name: Compile C reference
+        run: cc -std=c11 -Wall -Wextra -Werror src/allocator.c -o allocator
+      - name: Verify C reference
+        run: test "$(./allocator 60 25 15)" = "8 3 2"
