@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title desc">
+<title id="title">How the experimental FlexRIC control loop works</title>
+<desc id="desc">The emulated agent reports per-slice user counts through the RIC to the xApp. The xApp sends a new allocation through the RIC back to the agent.</desc>
+<rect width="960" height="250" rx="18" fill="#f3f7fb"/>
+<g font-family="Arial, sans-serif" text-anchor="middle" fill="#193a54">
+<g font-size="16" font-weight="bold"><text x="123" y="39">Demand (6, 2, 2)</text><text x="480" y="39">13 capacity units</text><text x="837" y="39">Shares (6, 2, 2)</text></g>
+<rect x="22" y="67" width="202" height="112" rx="12" fill="#dceaf7" stroke="#98b7d3"/>
+<rect x="379" y="67" width="202" height="112" rx="12" fill="#173951"/>
+<rect x="736" y="67" width="202" height="112" rx="12" fill="#fae6ee" stroke="#d7a2b8"/>
+<g font-size="21" font-weight="bold"><text x="123" y="114">E2 agent</text><text x="480" y="114" fill="#fff">Near-RT RIC</text><text x="837" y="114">Slicing xApp</text></g>
+<g font-size="16"><text x="123" y="143">Emulated gNB</text><text x="480" y="143" fill="#fff">FlexRIC</text><text x="837" y="143">Integer allocation</text></g>
+<g stroke="#23679d" stroke-width="3"><path d="M224 105H368 M581 105H725"/></g>
+<path fill="#23679d" d="M375 105l-13 -7v14z M732 105l-13 -7v14z"/>
+<path stroke="#af3968" stroke-width="3" d="M235 143H379 M592 143H736"/>
+<path fill="#af3968" d="M228 143l13 -7v14z M585 143l13 -7v14z"/>
+<g font-size="15" font-weight="bold" fill="#23679d"><text x="301" y="92">E2 report</text><text x="659" y="92">E42 report</text></g>
+<g font-size="15" font-weight="bold" fill="#a23460"><text x="301" y="168">E2 control</text><text x="659" y="168">E42 control</text></g>
+<text x="480" y="221" font-size="17">Slice IDs 0, 2, 5   •   Service model 145   •   10 of 10 requests served after control</text>
+</g></svg>
