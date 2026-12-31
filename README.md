@@ -4,6 +4,8 @@
 
 **Research artifact for UE-aware dynamic resource allocation and exact integer lexicographic max-min fairness.**
 
+![Experimental architecture](docs/architecture.svg)
+
 ## The problem
 
 A simulated network had capacity for **13 requests** but served only **8 of 10** because resources were assigned to the wrong slices. An adaptive xApp can redistribute the available capacity without increasing the total budget.
@@ -42,6 +44,10 @@ The source compares fractions using integer cross-multiplication to avoid floati
 ## Research files currently published
 
 - [Recorded results table](results/summary.csv)
+- [All 16 archived emulator logs](experiments/logs/)
+- [SHA-256 evidence manifest](docs/SHA256SUMS)
+- [Architecture diagram](docs/architecture.svg)
+- [Full evidence verification tests](tests/test_evidence.py)
 - [Standalone C reference allocator](src/allocator.c)
 - [Independent Python reference solver](scripts/reference_allocator.py)
 - [Archived-log extractor](scripts/extract_results.py) (requires raw logs)
@@ -54,7 +60,7 @@ The source compares fractions using integer cross-multiplication to avoid floati
 - [MIT license](LICENSE) for original standalone software and documentation
 - [Upstream license and redistribution notes](docs/LICENSE_NOTES.md)
 
-**Reproducibility status:** This repository currently publishes the standalone C reference and the six-run numerical summary. The independent Python solver, tests, CSV summaries and a static dashboard are published. **The 16 raw emulator logs are not yet uploaded**; therefore the log extractor and full archival regression test cannot be executed from a fresh clone. The standalone tests can be run now using `python -m unittest discover -s tests -p test_allocator.py -v`. The original FlexRIC integration is excluded pending verification of its upstream licensing terms. Do not treat the standalone C program as a complete FlexRIC xApp.
+**Reproducibility status:** All 16 archived emulator logs, the evidence manifest, independent C and Python reference allocators, CSV summaries, dashboard and regression tests are published. Run `python -m unittest discover -s tests -v` from a fresh clone to verify the logs and results. The original FlexRIC integration is excluded pending verification of its upstream licensing terms. Do not treat the standalone reference programs as a complete FlexRIC xApp.
 
 ## Research limitations
 
