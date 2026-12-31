@@ -1,0 +1,7 @@
+experiment,policy,total_demand,d0,d2,d5,a0,a2,a5,capacity,free,served,unmet,served_pct,min_satisfaction_pct,effective_utilization_pct,lambda_cost,fairness_gain,switch_cost,switching_units,received_reports,processed_reports,successful_controls,apply_delay_us,load_to_control_us,control_call_us,agent_log,xapp_log
+EXP023,fixed,10,6,2,2,4,4,5,13,0,8,2,80.0,66.666667,61.538462,0.000000,,,0,43,20,0,,,,agent_exp023_10ue_fixed.log,xapp_exp023_10ue_fixed.log
+EXP023,dynamic,10,6,2,2,6,2,2,13,3,10,0,100.0,100.0,76.923077,0.000000,0.333333,0.269231,3,43,20,1,6060,251,724,agent_exp023_10ue_dynamic.log,xapp_exp023_10ue_dynamic.log
+EXP022,fixed,12,8,2,2,4,4,5,13,0,8,4,66.666667,50.0,61.538462,0.000000,,,0,43,20,0,,,,agent_exp022_fixed.log,xapp_exp022_fixed.log
+EXP022,dynamic,12,8,2,2,8,2,2,13,1,12,0,100.0,100.0,92.307692,0.000000,0.500000,0.346154,4,44,20,1,5808,4578,981,agent_exp022_dynamic.log,xapp_exp022_dynamic.log
+EXP024,fixed,100,60,25,15,4,4,5,13,0,13,87,13.0,6.666667,100.0,0.000000,,,0,47,20,0,,,,agent_exp024_100ue_fixed_clean.log,xapp_exp024_100ue_fixed_clean.log
+EXP024,dynamic,100,60,25,15,8,3,2,13,0,13,87,13.0,12.0,100.0,0.000000,0.053333,0.307692,4,44,20,1,7256,419,1866,agent_exp024_100ue_dynamic_clean.log,xapp_exp024_100ue_dynamic_clean.log
