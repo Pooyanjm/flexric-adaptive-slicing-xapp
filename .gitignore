@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+*.db
+*.sqlite*
+.env
+*.key
+*.pem
+.DS_Store
+*.aux
+*.out
+/allocator
+/allocator.exe
